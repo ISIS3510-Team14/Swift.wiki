@@ -1,6 +1,4 @@
 
-## iOS (Swift)
-
 ### MVVM Architecture
 
 **What is the MVVM architecture in iOS?**
@@ -10,7 +8,9 @@ Model-View-ViewModel (MVVM) is a design pattern widely used in iOS app developme
 - View: It only performs things related to UI — Show/get information. Part of the view layer. It includes UI components such as buttons, labels, text fields, and views.
 
 - View Model: It receives information from VC, handles all this information, and sends it back to VC.
-- Model: This is only your model, nothing much here. It’s the same model as in MVC. It is used by VM and updates whenever VM sends new updates
+- Model: This is only your model, nothing much here. It’s the same model as in MVC. It is used by VM and updates whenever VM sends new updates.
+
+![1_mLCBJZmn9xXjGs-RmEU2hQ](https://github.com/user-attachments/assets/7538c931-7a4b-4802-bfd8-ac691dce8145)
 
 The following components diagram shows an overview of the Swift architecture and its use of the MVVM architectural pattern.
 
